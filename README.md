@@ -34,15 +34,6 @@
 
 在豆包客户端技能页选「通过 URL 创建」，填入本仓库的 GitHub 地址。客户端能否把仓库里的多个技能都列全取决于版本，没列全时回到方式一逐个上传。
 
-**本地 / 其他 Agent**
-
-把 `skills/engineering/*` 与 `skills/productivity/*` 复制到 `~/.agents/skills`（或宿主使用的技能目录），也可以让 Agent 直接读取本仓库。
-
-**建议顺序**
-
-1. 先装 `setup-matt-pocock-skills`，在目标仓库里跑一次，配置 issue tracker、分诊标签和领域文档位置。
-2. 装你常用的主流程技能。跨技能依赖要装齐：例如 `implement` 需要同时装 `tdd` 和 `code-review`。
-3. 模型可自动调用的技能（`tdd`、`code-review`、`diagnosing-bugs` 等）不装也能被点名，但装上后 Agent 才能自己加载。
 
 ## 使用方法
 
