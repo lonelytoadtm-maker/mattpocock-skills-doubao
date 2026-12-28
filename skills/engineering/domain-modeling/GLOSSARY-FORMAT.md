@@ -58,4 +58,4 @@ The skill infers which structure applies:
 - If only a root `GLOSSARY.md` exists, single context
 - If neither exists, create a root `GLOSSARY.md` lazily when the first term is resolved
 
-When multiple contexts exist, infer which one the current topic relates to. If unclear, ask.
+When multiple contexts exist, infer which one the current topic relates to. If unclear, ask: with the host's single-choice question picker when one is available (one option per candidate context, the best guess first and marked `（推荐）`, plus "都不合适就直接打字说"); otherwise in text.

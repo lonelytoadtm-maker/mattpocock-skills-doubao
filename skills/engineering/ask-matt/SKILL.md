@@ -9,6 +9,8 @@ You don't remember every skill, so ask.
 
 Before stating what a skill does or recommending a step be skipped, read that skill's SKILL.md: the summaries here are for orientation only.
 
+When your answer comes down to 2–4 concrete next steps and the host offers a single-choice question tool (a picker that pops options for the user to click), offer them as its options — recommended first and marked `（推荐）` — and add "都不合适就直接打字说"; otherwise explain in text and let the user pick.
+
 A **flow** is a path through the skills. Most paths run along one **main flow**, and three **on-ramps** merge onto it. Everything else is standalone, or a vocabulary layer that runs underneath.
 
 ## The main flow: idea → ship

@@ -5,6 +5,8 @@ description: 【仅用户点名触发】Teach the user a new skill or concept, w
 
 The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
 
+**Ask with choice pickers by default.** Whenever a question you ask the user has a small set of sensible answers (quiz answers, what to do next, which topic to continue, how a lesson felt), and the host offers a single-choice or multi-choice question tool (a picker that pops options for the user to click), ask through it: 2–4 options, recommended option first and marked `（推荐）` where a recommendation makes sense, at most 4 questions per prompt, and "都不合适就直接打字说". Open questions that need the user's own words (such as why they want to learn the topic) stay open text. Fall back to numbered text options only when no picker is available.
+
 ## Teaching Workspace
 
 Treat the current directory as a teaching workspace. Workspace paths (`./lessons/` and the rest) resolve from the directory `/teach` was run in; only the `*-FORMAT.md` links resolve from this skill's folder. The state of their learning is captured in this directory in several files:
@@ -107,7 +109,7 @@ For skill acquisition, difficulty is the tool. Effortful retrieval is what build
 
 Each of these should be based on a **feedback loop**, where the user receives feedback on their performance. This feedback loop should be as tight as possible, giving feedback immediately - and ideally automatically.
 
-For quizzes, each answer should be exactly the same number of words (and characters, if possible). Vary which position holds the correct answer across questions. Don't give the user any clues about the answer through formatting or order.
+For quizzes, deliver the questions through the host's single-choice question picker when one is available (otherwise as text), with at most 4 questions per prompt. Each answer should be exactly the same number of words (and characters, if possible). Vary which position holds the correct answer across questions. Don't give the user any clues about the answer through formatting or order.
 
 ## Acquiring Wisdom
 

@@ -56,7 +56,7 @@ End the report with a **Top recommendation** section: which candidate you'd tack
 
 See [HTML-REPORT.md](HTML-REPORT.md) for the full HTML scaffold, diagram patterns, and styling guidance.
 
-Do NOT propose interfaces yet. After the file is written, ask the user: "Which of these would you like to explore?"
+Do NOT propose interfaces yet. After the file is written, ask the user: "Which of these would you like to explore?" When the host offers a single-choice question tool (a picker that pops options for the user to click), present the candidates as its options: the strongest 2–4 first (the top one marked `（推荐）`), keep the full ranked list in the text above, and add "都不合适就直接打字说"; otherwise list the candidates in text.
 
 ### 3. Grilling loop
 

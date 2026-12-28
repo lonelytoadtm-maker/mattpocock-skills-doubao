@@ -9,7 +9,7 @@ A prototype is **throwaway code that answers a question**. The question decides 
 
 ## Pick a branch
 
-Identify which question is being answered, using the user's prompt, the surrounding code, or by asking if the user is around:
+Identify which question is being answered, using the user's prompt, the surrounding code, or by asking if the user is around. When you have to ask, use the host's single-choice question picker if one is available (options: `逻辑 / 状态原型` and `界面原型`, the one that fits better first and marked `（推荐）`, plus "都不合适就直接打字说"); otherwise ask in text:
 
 - **"Does this logic / state model feel right?"** → read [LOGIC.md](LOGIC.md).
 - **"What should this look like?"** → read [UI.md](UI.md).

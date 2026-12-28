@@ -51,6 +51,9 @@ Ask the user:
 - Does the granularity feel right? (too coarse / too fine)
 - Are the blocking edges correct: does each ticket only depend on tickets that genuinely gate it?
 - Should any tickets be merged or split further?
+- Approve this breakdown for publishing? (yes / not yet)
+
+When the host offers a single-choice or multi-choice question tool (a picker that pops options for the user to click), ask these as the picker's questions: at most 4 questions in one prompt, 2–4 options each, recommended option first and marked `（推荐）` (for example granularity: `刚好`（推荐）/ `太粗` / `太细`; blocking edges: `都对`（推荐）/ `有要改的`; merge or split: `不用`（推荐）/ `要合并` / `要再拆`; publish: `可以发布`（推荐）/ `先改`), plus "都不合适就直接打字说". Fall back to numbered text questions only when no picker is available.
 
 Iterate until the user approves the breakdown.
 

@@ -32,7 +32,7 @@ Look at the current repo to understand its starting state. Read whatever exists;
 
 Summarise what's present and what's missing. Then take the sections in order. One section, one answer, then the next.
 
-Lead each section with the recommended answer so the user can accept it in a word. Give a one-line explainer only when the choice genuinely branches; skip the section entirely when exploration already settled it (Section B when `triage` isn't installed, Section C when there's only one bounded context).
+Lead each section with the recommended answer so the user can accept it in a word. Give a one-line explainer only when the choice genuinely branches; skip the section entirely when exploration already settled it (Section B when `triage` isn't installed, Section C when there's only one bounded context). When the host offers a single-choice or multi-choice question tool (a picker that pops options for the user to click), ask each section through it: 2–4 options, recommended option first and marked `（推荐）`, one section per prompt, and a line "都不合适就直接打字说" wherever the real answer could fall outside the options. Fall back to text only when no picker tool is available.
 
 **Section A: Issue tracker.**
 
@@ -68,7 +68,7 @@ Show the user a draft of:
 - The `## Agent skills` block to add to whichever of `CLAUDE.md` / `AGENTS.md` is being edited (see step 4 for selection rules)
 - The contents of `docs/agents/issue-tracker.md`, `docs/agents/domain.md`, and `docs/agents/triage-labels.md` (the last only when `triage` is installed)
 
-Let them edit before writing.
+Let them edit before writing. Then confirm through the choice picker when one is available: `按草稿写入`（推荐）/ `先改一改` / `先不写`, plus "都不合适就直接打字说"; otherwise confirm in text.
 
 ### 4. Write
 

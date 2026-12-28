@@ -23,6 +23,14 @@ Format a round like so:
 
 Word each question so "yes" accepts your recommended answer.
 
+**Ask with choice pickers by default.** When the host offers a single-choice or multi-choice question tool (one that pops options for the user to click, such as `interaction_ask`), use it for each round instead of prose:
+
+- One question per picker question, each with 2–4 concrete options. Put your recommended answer first and mark it `（推荐）` in the option label.
+- A picker prompt holds at most 4 questions. If the frontier is larger, ask the first 4 now and carry the rest to the next round.
+- Offer only real alternatives. When the true answer could fall outside them, add a short line next to the picker: "都不合适就直接打字说".
+- Use multi-choice when the options are not mutually exclusive; use single-choice otherwise.
+- Fall back to the ❓ / ➡️ text format above only when no picker tool is available.
+
 Each round the user answers reshapes the tree: settled decisions push the frontier outward and unblock questions that depended on them. Recompute the frontier and ask the next round. A question whose answer depends on another question still open in this round belongs to a _later_ round, not this one.
 
 Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, tools, etc.), look it up yourself with your tools; if the lookup would flood this conversation, do it in a fresh session (or a sub-agent, if your host offers one) and bring back only the answer. Never ask the user for anything you could look up yourself. The _decisions_ are the user's: put each to them and wait.
