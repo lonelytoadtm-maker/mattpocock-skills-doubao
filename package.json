@@ -1,0 +1,16 @@
+{
+  "name": "mattpocock-skills-doubao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial Doubao (豆包) adaptation of Matt Pocock's agent skills for real engineering (27 skills)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lonelytoadtm-maker/mattpocock-skills-doubao"
+  },
+  "scripts": {
+    "check": "node scripts/check-frontmatter.mjs && node scripts/check-doubao-adaptation.mjs",
+    "check-frontmatter": "node scripts/check-frontmatter.mjs",
+    "check-adaptation": "node scripts/check-doubao-adaptation.mjs"
+  }
+}
